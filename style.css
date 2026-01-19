@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  text-decoration: none;
+}
+
+body {
+  background: #fff;
+  color: #333;
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+nav ul {
+  list-style: none;   
+  padding: 0;
+  margin: 0;
+  display: flex;
+}
+.nav_item{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.nav_item a{
+    color: #363853;
+    transition: 0.5s;
+}
+.nav_item a:hover{
+    color: #FF6838;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff6838;
+}
+
+
+.btn {
+  background: #ff6838;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 60px 80px;
+}
+
+.hero-text {
+  width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-text span {
+  color: #ff6838;
+}
+
+.hero-text p {
+  margin-bottom: 30px;
+  color: #777;
+}
+
+.hero-buttons a {
+  margin-left: 20px;
+  color: #333;
+}
+
+.hero-img img {
+  width: 450px;
+}
+
+
+.service {
+  display: flex;
+  align-items: center;
+  padding: 80px;
+}
+
+.service-text {
+  margin-left: 60px;
+}
+
+.service h2 span {
+  color: #ff6838;
+}
+
+.service p {
+  margin: 20px 0;
+  color: #777;
+}
+
+
+.restaurants {
+  padding: 80px;
+  text-align: center;
+}
+
+.restaurants span {
+  color: #ff6838;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.card {
+  width: 30%;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  padding: 15px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* APP */
+.app {
+  display: flex;
+  align-items: center;
+  padding: 80px;
+}
+
+.app span {
+  color: #ff6838;
+}
+
+.stores img {
+  width: 140px;
+  margin-right: 10px;
+}
+
+
+.subscribe {
+  background: #ff6838;
+  padding: 60px;
+  text-align: center;
+  color: #fff;
+  margin: 80px;
+  border-radius: 30px;
+}
+
+.subscribe-box {
+  margin-top: 20px;
+}
+
+.subscribe-box input {
+  padding: 12px;
+  width: 300px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  margin-right: 10px;
+}
